@@ -31,6 +31,10 @@ Test your knowledge with our [HTML Quiz](./HTML-Quiz).
 
 For any queries or suggestions, feel free to reach out via the [Discussions page](https://github.com/techshade/html-one-video/discussions).
 
+- [Issues](https://github.com/techshade/html-one-video/issues)
+- [Wiki](https://github.com/techshade/html-one-video/wiki)
+
+
 ---
 
 Happy learning and coding!
